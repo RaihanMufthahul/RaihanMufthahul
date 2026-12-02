@@ -1,8 +1,8 @@
 <div align="center">
 
-# Halo, saya Raihan Mufthahul 👋
+# Halo, i 'am Raihan Mufthahul 👋
 
-**Data Science Enthusiast** • Fokus pada analisis data, visualisasi, dan eksplorasi pola dari data.
+**Data Science Enthusiast** Focused on data analysis, visualization, and the exploration of patterns within data.
 
 <br>
 
@@ -22,18 +22,18 @@
 
 ---
 
-### Fokus Workflow Data Science
+### Data Science Workflow Focus
 
-| Tahapan | Tools Utama | Fokus Kerja |
+| Stage | Key Tools | Work Focus |
 | :--- | :--- | :--- |
-| **Data Wrangling** | `Python`, `Pandas` | *Cleaning*, *filtering*, *merging*, dan penanganan *missing value* |
-| **Exploratory Data Analysis** | `Pandas`, `Seaborn` | Distribusi data, korelasi, dan deteksi *outlier* |
-| **Visualization** | `Seaborn` | Grafik statistik yang bersih dan mudah dipahami |
+| **Data Wrangling** | `Python`, `Pandas` | Cleaning, filtering, merging, and handling missing values ​​|
+| **Exploratory Data Analysis** | `Pandas`, `Seaborn` | Data distribution, correlations, and outlier detection |
+| **Visualization** | `Seaborn` | Clear and intuitive statistical charts |
 
 ---
 
-### Fokus & Catatan
+### Focus & Notes
 
-* Mengolah dan membersihkan data tabular menggunakan **Python** dan **Pandas**.
-* Membuat visualisasi statistik yang jelas dan informatif dengan **Seaborn**.
-* Mendokumentasikan proses eksplorasi data (*EDA*) secara rapi di tiap repositori proyek.
+* Processing and cleaning tabular data using **Python** and **Pandas**.
+* Creating clear and informative statistical visualizations with **Seaborn**.
+* Documenting the exploratory data analysis (*EDA*) process in an organized manner within each project repository.
